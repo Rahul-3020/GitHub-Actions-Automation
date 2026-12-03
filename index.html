@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rahul Kumar Mandal — DevOps Engineer specializing in AWS, Terraform, Kubernetes, CI/CD, and DevSecOps." />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Rahul Kumar Mandal | DevOps Engineer</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111c2e;
+      --panel-2: #152238;
+      --text: #e8eef8;
+      --muted: #a8b6ca;
+      --accent: #55d6be;
+      --accent-2: #77a8ff;
+      --line: rgba(183, 202, 230, .15);
+      --shadow: 0 18px 50px rgba(0,0,0,.24);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0; background: radial-gradient(circle at 80% 0%, #142744 0, transparent 32%), var(--bg);
+      color: var(--text); font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+    .site-header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px); background: rgba(11,18,32,.84); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.05rem; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 24px; align-items: center; color: var(--muted); font-size: .92rem; }
+    .nav-links a:hover { color: var(--accent); }
+    .menu-button { display: none; background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font: inherit; }
+    .hero { padding: 92px 0 76px; display: grid; grid-template-columns: 1.45fr .75fr; gap: 54px; align-items: center; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .13em; text-transform: uppercase; font-size: .76rem; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.04; letter-spacing: -.06em; margin: 16px 0; }
+    h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); max-width: 680px; font-size: 1.08rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 18px; border-radius: 11px; font-weight: 750; border: 1px solid var(--line); transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button.primary { background: var(--accent); color: #06201c; border-color: transparent; }
+    .button.secondary { background: rgba(255,255,255,.03); }
+    .hero-card { background: linear-gradient(145deg, rgba(85,214,190,.12), rgba(119,168,255,.08)), var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 28px; box-shadow: var(--shadow); }
+    .terminal-top { display: flex; gap: 7px; margin-bottom: 24px; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff6b6b; }
+    .dot:nth-child(2) { background: #ffd166; } .dot:nth-child(3) { background: var(--accent); }
+    .code-line { color: var(--muted); font: .9rem/2.05 ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+    .code-line strong { color: var(--accent); font-weight: 600; }
+    .code-line em { color: var(--accent-2); font-style: normal; }
+    section { padding: 68px 0; }
+    .section-heading { margin-bottom: 30px; }
+    .section-heading h2 { margin: 7px 0 8px; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.045em; }
+    .section-heading p { color: var(--muted); margin: 0; max-width: 680px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+    .stat, .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .stat strong { display: block; color: var(--accent); font-size: 1.8rem; letter-spacing: -.04em; }
+    .stat span { color: var(--muted); font-size: .9rem; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; }
+    .about-copy { color: var(--muted); }
+    .focus-list { display: grid; gap: 12px; }
+    .focus-item { padding: 13px 15px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.025); }
+    .focus-item b { color: var(--text); }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .skill-card h3, .project-card h3, .experience-card h3 { margin: 0 0 12px; font-size: 1.08rem; }
+    .skill-card p { margin: 0; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { border: 1px solid rgba(85,214,190,.2); background: rgba(85,214,190,.07); color: #c5f7ed; border-radius: 999px; padding: 5px 10px; font-size: .82rem; }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { display: flex; flex-direction: column; min-height: 100%; }
+    .project-card p, .experience-card p { color: var(--muted); margin: 0 0 15px; }
+    .project-card ul, .experience-card ul { color: var(--muted); padding-left: 19px; margin: 0 0 18px; }
+    .project-card li, .experience-card li { margin: 7px 0; }
+    .project-card .tags { margin-top: auto; padding-top: 12px; }
+    .project-kicker { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+    .experience-card { position: relative; padding-left: 28px; }
+    .experience-card:before { content: ""; position: absolute; left: 0; top: 6px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), transparent); }
+    .experience-card:after { content: ""; position: absolute; left: -5px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px rgba(85,214,190,.12); }
+    .experience-meta { color: var(--accent-2); font-size: .9rem; margin-bottom: 14px; }
+    .education-card { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+    .education-card p { margin: 5px 0 0; color: var(--muted); }
+    .education-year { color: var(--accent); white-space: nowrap; font-weight: 700; }
+    .contact-panel { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding: 30px; border-radius: 22px; background: linear-gradient(110deg, rgba(85,214,190,.13), rgba(119,168,255,.1)), var(--panel); border: 1px solid var(--line); }
+    .contact-panel p { color: var(--muted); margin: 6px 0 0; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 25px 0; font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; padding-top: 66px; gap: 32px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 620px) {
+      .container { width: min(100% - 28px, 1100px); }
+      .menu-button { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; padding: 18px 22px; background: #101b2d; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; }
+      .nav-links.open { display: flex; }
+      .stats, .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+      section { padding: 52px 0; }
+      .education-card { align-items: flex-start; flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">RAHUL<span>.</span></a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero" id="home">
+      <div>
+        <div class="eyebrow">DevOps Engineer · Bengaluru, India</div>
+        <h1>Building reliable systems.<br /><span>Automating delivery.</span></h1>
+        <p>I'm Rahul Kumar Mandal, a DevOps Engineer with 3+ years of hands-on experience in AWS cloud infrastructure, Terraform, Kubernetes on Amazon EKS, Docker, Jenkins CI/CD, and DevSecOps. I focus on automation, reliability, observability, and secure deployments.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="Rahul_DevOps_Resume.pdf" download>Download resume</a>
+          <a class="button secondary" href="mailto:rahul.devops0696@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="DevOps profile terminal illustration">
+        <div class="terminal-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+        <div class="code-line"><strong>$ whoami</strong></div>
+        <div class="code-line">rahul-kumar-mandal</div>
+        <div class="code-line"><strong>$ focus --areas</strong></div>
+        <div class="code-line"><em>AWS</em> · Terraform · Kubernetes</div>
+        <div class="code-line">CI/CD · DevSecOps · Monitoring</div>
+        <div class="code-line"><strong>$ status</strong></div>
+        <div class="code-line"><em>●</em> Automating infrastructure & delivery</div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">About me</div><h2>Engineering for dependable delivery</h2><p>Cloud infrastructure and automation, with reliability and security built into the workflow.</p></div>
+        <div class="about-grid">
+          <div class="card about-copy">
+            <p>I work across cloud infrastructure, containerization, CI/CD automation, and monitoring. My experience includes building modular Terraform infrastructure, designing resilient three-tier AWS environments, deploying workloads to Amazon EKS, and integrating security checks into delivery pipelines.</p>
+            <p>I also use Prometheus, Grafana, and AWS CloudWatch to monitor applications and infrastructure and to support faster troubleshooting.</p>
+          </div>
+          <div class="focus-list">
+            <div class="focus-item"><b>Infrastructure as Code</b><br /><span class="about-copy">Reusable Terraform modules and remote state management</span></div>
+            <div class="focus-item"><b>Container orchestration</b><br /><span class="about-copy">Docker, Amazon EKS, Helm, and HPA</span></div>
+            <div class="focus-item"><b>Secure CI/CD</b><br /><span class="about-copy">Jenkins, GitHub Actions, SonarQube, and Trivy</span></div>
+            <div class="focus-item"><b>Observability</b><br /><span class="about-copy">Prometheus, Grafana, and CloudWatch</span></div>
+          </div>
+        </div>
+        <div class="stats" aria-label="Career highlights">
+          <div class="stat"><strong>99.9%</strong><span>System availability achieved</span></div>
+          <div class="stat"><strong>2 days → ~20 min</strong><span>Infrastructure provisioning time</span></div>
+          <div class="stat"><strong>3+ years</strong><span>Hands-on DevOps experience</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Technical toolkit</div><h2>Skills & technologies</h2><p>Tools and platforms listed in my professional experience and technical skills.</p></div>
+        <div class="skills-grid">
+          <article class="card skill-card"><h3>Cloud platforms</h3><div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">EC2</span><span class="tag">VPC</span><span class="tag">ALB</span><span class="tag">Auto Scaling</span><span class="tag">RDS Multi-AZ</span><span class="tag">IAM</span><span class="tag">S3</span><span class="tag">EKS</span><span class="tag">Spot Instances</span></div></article>
+          <article class="card skill-card"><h3>CI/CD & version control</h3><div class="tags"><span class="tag">Jenkins</span><span class="tag">GitHub Actions</span><span class="tag">GitLab</span><span class="tag">Git</span><span class="tag">GitHub</span></div></article>
+          <article class="card skill-card"><h3>Containers & orchestration</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Amazon EKS</span><span class="tag">HPA</span><span class="tag">Helm</span><span class="tag">Docker Compose</span></div></article>
+          <article class="card skill-card"><h3>Infrastructure & configuration</h3><div class="tags"><span class="tag">Terraform</span><span class="tag">Terraform Modules</span><span class="tag">S3 Remote Backend</span><span class="tag">DynamoDB State Locking</span><span class="tag">Ansible</span></div></article>
+          <article class="card skill-card"><h3>Observability & security</h3><div class="tags"><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">CloudWatch</span><span class="tag">SonarQube</span><span class="tag">Trivy</span><span class="tag">RBAC</span></div></article>
+          <article class="card skill-card"><h3>Scripting, OS & data</h3><div class="tags"><span class="tag">Bash</span><span class="tag">Shell</span><span class="tag">Python</span><span class="tag">Groovy</span><span class="tag">YAML</span><span class="tag">Linux / Ubuntu</span><span class="tag">DNS</span><span class="tag">SSL/TLS</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">DynamoDB</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Career</div><h2>Professional experience</h2></div>
+        <article class="card experience-card">
+          <h3>DevOps Engineer · Openova Solutions Pvt. Ltd.</h3>
+          <div class="experience-meta">September 2023 – Present</div>
+          <ul>
+            <li>Automated infrastructure provisioning with modular Terraform, an S3 remote backend, and DynamoDB state locking, reducing pre-production setup time from 2 days to approximately 20 minutes.</li>
+            <li>Designed resilient three-tier AWS architectures using VPC, public/private subnets, ALB, Auto Scaling Groups, EC2, RDS Multi-AZ, IAM, and S3, achieving 99.9% system availability.</li>
+            <li>Reduced AWS costs through EC2 right-sizing and Spot Instances.</li>
+            <li>Containerized applications with Docker and deployed them to Amazon EKS using Helm; configured HPA for dynamic workload scaling.</li>
+            <li>Built Jenkins and GitHub Actions pipelines to build, test, package Docker images, and deploy applications.</li>
+            <li>Integrated SonarQube code analysis and Trivy image scanning into the delivery workflow.</li>
+            <li>Set up Prometheus and Grafana monitoring for workloads and underlying infrastructure to support faster troubleshooting.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>Selected projects and implementation details from my resume.</p></div>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-kicker">AWS · Kubernetes · DevSecOps</div>
+            <h3>E-Office Management System</h3>
+            <p>Infrastructure automation and secure application delivery on AWS and Amazon EKS.</p>
+            <ul>
+              <li>Provisioned the AWS environment (EC2, S3, EKS) with Terraform, making development environment builds 30% faster.</li>
+              <li>Built a six-stage Jenkins pipeline: checkout, build, SonarQube analysis, Trivy scan, Docker image, and deployment.</li>
+              <li>Deployed services to EKS using Helm charts, with RBAC controlling cluster access.</li>
+              <li>Created Grafana dashboards using Prometheus metrics for the application and cluster.</li>
+            </ul>
+            <div class="tags"><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">EKS</span><span class="tag">Helm</span><span class="tag">SonarQube</span><span class="tag">Trivy</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
+          </article>
+          <article class="card project-card">
+            <div class="project-kicker">GCP · CI/CD · Containers</div>
+            <h3>BookHub – Online Library Platform</h3>
+            <p>Automated application builds and releases with a container-based deployment workflow on GCP.</p>
+            <ul>
+              <li>Automated builds and releases with Jenkins, Docker, and Docker Compose, publishing versioned images to Docker Hub.</li>
+              <li>Hosted the application on Compute Engine with Cloud SQL and Cloud Storage.</li>
+              <li>Managed IAM permissions and maintained Jenkinsfiles in Git.</li>
+            </ul>
+            <div class="tags"><span class="tag">GCP</span><span class="tag">Compute Engine</span><span class="tag">Cloud SQL</span><span class="tag">Cloud Storage</span><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Git</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Education & learning</div><h2>Education and training</h2></div>
+        <div class="card education-card">
+          <div><h3>Master of Computer Applications (MCA)</h3><p>Lovely Professional University</p></div>
+          <div class="education-year">2021 – 2023</div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin:0 0 8px">Professional training</h3>
+          <p style="color:var(--muted);margin:0">CloudDevOpsHub — Multi-Cloud with AWS + DevOps + AI; Mastering Top 10 AWS Services; Ansible & Terraform Workshop.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div><div class="eyebrow">Contact</div><h2 style="margin:6px 0 0;font-size:1.8rem">Let's build something reliable.</h2><p>Open to connecting about DevOps and cloud engineering opportunities.</p></div>
+          <div class="contact-links">
+            <a class="button primary" href="mailto:rahul.devops0696@gmail.com">Email me</a>
+            <a class="button secondary" href="tel:+918210711446">Call</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/rahul-kumar-mandal-abb37a1a4" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+        <p style="color:var(--muted);font-size:.9rem;margin:18px 2px 0">Bengaluru, India · +91-8210711446 · rahul.devops0696@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Rahul Kumar Mandal</span><span>DevOps Engineer · Built with HTML & CSS</span></div></footer>
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
